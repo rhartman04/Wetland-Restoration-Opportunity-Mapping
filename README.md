@@ -23,4 +23,4 @@ Instructions for Running the Program:
 
 Necessary Data:
 
-With the GitHub repository
+Donwload through this link [https://iastate.box.com/s/ehkw07s0mj4nzgiwgixt84dp3uv7ouw3]
